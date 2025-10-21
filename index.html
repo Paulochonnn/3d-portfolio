@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paul GILLES - Portfolio</title>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <canvas class="webgl"></canvas>
+
+  <div class="controls">
+    <div class="control-btn" id="toggleMode">
+      <i data-lucide="sun" class="icon-svg"></i>
+      <div class="toggle-switch">
+        <div class="toggle-slider"></div>
+      </div>
+      <i data-lucide="moon" class="icon-svg"></i>
+    </div>
+    
+    <div class="control-btn" id="toggleAudio">
+      <i data-lucide="volume-off" class="icon-svg"></i>
+      <div class="toggle-switch">
+        <div class="toggle-slider"></div>
+      </div>
+      <i data-lucide="volume-2" class="icon-svg"></i>
+    </div>
+  </div>
+
+  <!-- Section d'accueil -->
+  <div class="intro-section" id="introSection">
+    <h1 class="intro-title">Paul GILLES</h1>
+    <p class="intro-subtitle">Front-End Dev in Training | Engineer</p>
+  </div>
+  
+  <!-- Portfolio text -->
+  <div class="portfolio-text" id="portfolioText">Portfolio</div>
+
+  <!-- Panneau de contenu -->
+  <div class="content-panel" id="contentPanel">
+    <button class="close-btn" id="closeBtn">
+      <i data-lucide="x" class="icon-svg"></i>
+    </button>
+    
+    <div class="content-wrapper">
+      <h2 id="panelTitle">My Work</h2>
+      <div id="panelContent">
+        <p>Contenu du panneau ici...</p>
+      </div>
+    </div>
+  </div>
+
+
+  <script type="module" src="/main.js"></script>
+  <script>
+    // Initialiser les icônes Lucide
+    if (typeof lucide !== 'undefined') {
+      lucide.createIcons();
+    }
+  </script>
+</body>
+</html>
