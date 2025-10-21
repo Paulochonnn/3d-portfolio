@@ -51,7 +51,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [GitHub Repository](https://github.com/Paulochonnn/3d-portfolio)
-- Live Site URL: [Netlify Deployment](https://paulochonnn-3d-portfolio.netlify.app)
+- Live Site URL: [Netlify Deployment](https://paulgilles-portfolio.netlify.app/)
 
 ## My process
 
